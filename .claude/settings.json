@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "uv run --project \"/Users/himanshu/github/FDE Course/01_Claude/hooks_aag_example/hooks-aag\" \"/Users/himanshu/github/FDE Course/01_Claude/hooks_aag_example/hooks-aag/main.py\" 2>/dev/null || true",
+            "statusMessage": "Playing notification sound..."
+          }
+        ]
+      }
+    ]
+  }
+}
